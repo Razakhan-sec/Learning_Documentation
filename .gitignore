@@ -1,0 +1,7 @@
+cat << 'EOF' > .gitignore
+# Ignore compiled executables inside 1st-CCE, keep .cpp files
+1st-CCE/**/*
+!1st-CCE/**/
+!1st-CCE/**/*.cpp
+EOF
+
